@@ -1,0 +1,8 @@
+
+测试：
+python A_PCsampling_demo.py
+训练：
+1.
+nohup python main.py --config=aapm_sin_ncsnpp_gb.py --workdir=exp_img256_coin --mode=train --eval_folder=result
+2.
+nohup python main2.py --config=aapm_sin_ncsnpp_gb2.py --workdir=exp_freq256_coin --mode=train --eval_folder=result
